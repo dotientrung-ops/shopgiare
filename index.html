@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Thuc an ] - Dinh Dưỡng Toàn Diện</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Cấu hình Font và các lớp màu cơ bản theo phong cách website nông nghiệp */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fbf8; /* Màu nền nhẹ nhàng */
+            padding-top: 64px; /* Space for fixed nav */
+        }
+        /* Định nghĩa màu sắc tùy chỉnh: Xanh chủ đạo và Vàng điểm nhấn */
+        .color-primary { background-color: #059669; } /* emerald-600 */
+        .color-accent { background-color: #f59e0b; } /* amber-500 */
+        .text-primary { color: #059669; }
+        .border-primary { border-color: #059669; }
+        .shadow-custom { box-shadow: 0 10px 15px -3px rgba(5, 150, 105, 0.1), 0 4px 6px -2px rgba(5, 150, 105, 0.05); }
+
+        /* Hiệu ứng di chuột cho các thẻ sản phẩm/blog */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(5, 150, 105, 0.2), 0 10px 10px -5px rgba(5, 150, 105, 0.04);
+        }
+        /* Đảm bảo chiều rộng của các phần tử nội dung */
+        .container-xl {
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR (Trang Chủ Active) -->
+    <div class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+        <div class="container-xl flex justify-between items-center py-4 px-4 md:px-6">
+            <div class="text-xl font-bold text-emerald-600">
+                <a href="thuc_an_chan_nuoi.html" class="flex items-center">
+                    <!-- Logo placeholder -->
+                    <div class="text-3xl mr-2 text-amber-500">🌾</div>
+                    <span>Dinh Dưỡng Gia Súc</span>
+                </a>
+            </div>
+            <nav class="space-x-4 flex items-center">
+                <a href="index.html" class="text-emerald-600 font-bold border-b-2 border-amber-500 pb-1">Trang Chủ</a>
+                <a href="sanpham.html" class="text-gray-600 hover:text-emerald-600 font-medium transition duration-150">Sản Phẩm</a>
+                <!-- Nút Liên Hệ được làm nổi bật -->
+                <a href="lienhe.html" class="bg-amber-500 text-gray-900 text-sm font-semibold py-2 px-4 rounded-full hover:bg-amber-600 transition duration-150 ml-4">Liên Hệ</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- 1. PHẦN BANNER CHÍNH (HERO SECTION) -->
+    <section class="relative bg-emerald-700 h-96 sm:h-[480px] flex items-center overflow-hidden mt-[-64px]"> <!-- Adjusted margin for fixed nav -->
+        <!-- Lớp phủ màu xanh nhẹ nhàng -->
+        <div class="absolute inset-0 bg-emerald-900 opacity-80"></div>
+        
+        <!-- Hình ảnh minh họa mờ (đặt làm nền) -->
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://placehold.co/1920x600/065f46/ffffff?text=Ngành+Thức+Ăn+Chăn+Nuôi'); opacity: 0.2;"></div>
+
+        <!-- Nội dung Banner -->
+        <div class="container-xl relative z-10 px-4 md:px-6 text-center text-white">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Dinh Dưỡng Toàn Diện Cho Gia Súc Việt
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light max-w-3xl mx-auto">
+                Cung cấp giải pháp thức ăn chăn nuôi chất lượng cao, giúp tăng trưởng tối ưu, cải thiện năng suất và đảm bảo an toàn.
+            </p>
+            <!-- Nút Kêu Gọi Hành Động (CTA) - ĐÃ CẬP NHẬT LINK -->
+            <a href="sanpham.html" class="inline-block bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-8 rounded-xl transition duration-300 transform hover:scale-105 shadow-xl">
+                Khám Phá Sản Phẩm Ngay
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. PHẦN GIÁ TRỊ CỐT LÕI (VALUES SECTION) -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container-xl px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
+                Giá Trị Của Chúng Tôi: Cam Kết Chất Lượng Vàng
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Thẻ 1: Công nghệ tiên tiến -->
+                <div class="p-6 bg-emerald-50 rounded-xl shadow-custom text-center transition duration-300 card-hover">
+                    <div class="text-5xl text-emerald-600 mb-4">🔬</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-700">Công Nghệ Châu Âu</h3>
+                    <p class="text-gray-600">Áp dụng quy trình sản xuất hiện đại, tự động hóa cao từ các đối tác hàng đầu châu Âu, đảm bảo chất lượng đồng nhất.</p>
+                </div>
+
+                <!-- Thẻ 2: Nguyên liệu tự nhiên -->
+                <div class="p-6 bg-emerald-50 rounded-xl shadow-custom text-center transition duration-300 card-hover">
+                    <div class="text-5xl text-emerald-600 mb-4">🌱</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-700">Nguyên Liệu Chọn Lọc</h3>
+                    <p class="text-gray-600">Sử dụng 100% nguyên liệu tự nhiên, không biến đổi gen (Non-GMO), đã qua kiểm định nghiêm ngặt về vệ sinh an toàn thực phẩm.</p>
+                </div>
+
+                <!-- Thẻ 3: Hỗ trợ chuyên gia -->
+                <div class="p-6 bg-emerald-50 rounded-xl shadow-custom text-center transition duration-300 card-hover">
+                    <div class="text-5xl text-emerald-600 mb-4">👨‍🔬</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-700">Đội Ngũ Chuyên Gia</h3>
+                    <p class="text-gray-600">Đội ngũ kỹ sư dinh dưỡng giàu kinh nghiệm, sẵn sàng tư vấn giải pháp chăn nuôi tối ưu cho từng loại vật nuôi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PHẦN THÔNG TIN NỔI BẬT (HIGHLIGHTS SECTION) -->
+    <section class="py-16 md:py-24 bg-emerald-50">
+        <div class="container-xl px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
+                Thành Tựu Và Điểm Khác Biệt
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <!-- Hình ảnh minh họa -->
+                <div class="rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://placehold.co/600x400/065f46/ffffff?text=Kho+Nguyên+Liệu+Hiện+Đại" alt="Kho nguyên liệu" class="w-full h-auto object-cover">
+                </div>
+                <!-- Danh sách nổi bật -->
+                <div class="space-y-6">
+                    <!-- Mục 1 -->
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 color-accent p-3 rounded-full text-white mt-1">
+                            <!-- Icon check -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Hiệu Suất Chuyển Hóa Cao</h3>
+                            <p class="text-gray-600">Công thức độc quyền giúp vật nuôi hấp thụ tối đa dinh dưỡng, giảm chi phí thức ăn trên mỗi kg tăng trọng.</p>
+                        </div>
+                    </div>
+                    <!-- Mục 2 -->
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 color-accent p-3 rounded-full text-white mt-1">
+                            <!-- Icon check -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Sản Phẩm Đa Dạng</h3>
+                            <p class="text-gray-600">Cung cấp giải pháp dinh dưỡng chuyên biệt cho từng giai đoạn phát triển của Heo, Gia Cầm, và Bò.</p>
+                        </div>
+                    </div>
+                    <!-- Mục 3 -->
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 color-accent p-3 rounded-full text-white mt-1">
+                            <!-- Icon check -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Tiêu Chuẩn ISO 22000</h3>
+                            <p class="text-gray-600">Toàn bộ quy trình sản xuất đạt chứng nhận quốc tế về quản lý an toàn thực phẩm, mang lại sự yên tâm tuyệt đối.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PHẦN SẢN PHẨM (PRODUCTS PREVIEW) - LIÊN KẾT ĐẾN SANPHAM.HTML -->
+    <section id="san-pham" class="py-16 md:py-24 bg-white">
+        <div class="container-xl px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-800">
+                Các Dòng Sản Phẩm Tiêu Biểu
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12">
+                Chúng tôi cung cấp giải pháp dinh dưỡng toàn diện cho mọi vật nuôi.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Thẻ 1: Heo -->
+                <a href="sanpham.html#heo" class="block bg-emerald-50 rounded-xl overflow-hidden shadow-lg border-2 border-transparent hover:border-amber-500 transition duration-300 card-hover text-center p-6">
+                    <div class="text-6xl mb-4">🐖</div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">Thức Ăn Cho Heo</h3>
+                    <p class="text-gray-600 text-sm">Dinh dưỡng chuyên sâu theo từng giai đoạn phát triển.</p>
+                </a>
+                <!-- Thẻ 2: Gia Cầm -->
+                <a href="sanpham.html#giacam" class="block bg-emerald-50 rounded-xl overflow-hidden shadow-lg border-2 border-transparent hover:border-amber-500 transition duration-300 card-hover text-center p-6">
+                    <div class="text-6xl mb-4">🐓</div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">Thức Ăn Cho Gia Cầm</h3>
+                    <p class="text-gray-600 text-sm">Tăng trưởng nhanh, sản lượng trứng và thịt vượt trội.</p>
+                </a>
+                <!-- Thẻ 3: Bò -->
+                <a href="sanpham.html#bo" class="block bg-emerald-50 rounded-xl overflow-hidden shadow-lg border-2 border-transparent hover:border-amber-500 transition duration-300 card-hover text-center p-6">
+                    <div class="text-6xl mb-4">🐄</div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">Thức Ăn Cho Bò</h3>
+                    <p class="text-gray-600 text-sm">Giải pháp cho bò sữa và bò thịt, tối ưu hóa chất lượng.</p>
+                </a>
+                <!-- Thẻ 4: Thủy Sản -->
+                <a href="sanpham.html#thuysan" class="block bg-emerald-50 rounded-xl overflow-hidden shadow-lg border-2 border-transparent hover:border-amber-500 transition duration-300 card-hover text-center p-6">
+                    <div class="text-6xl mb-4">🦐</div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">Thức Ăn Thủy Sản</h3>
+                    <p class="text-gray-600 text-sm">Viên cám chất lượng, bền nước, thân thiện với môi trường.</p>
+                </a>
+            </div>
+            <!-- Nút xem chi tiết sản phẩm -->
+            <div class="text-center mt-12">
+                <a href="sanpham.html" class="inline-flex items-center color-primary hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-xl transition duration-300 shadow-lg">
+                    Xem Toàn Bộ Danh Mục Sản Phẩm
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PHẦN BLOG/TIN TỨC (BLOG SECTION) - VẪN GIỮ LIÊN KẾT MOCK UP -->
+    <section class="py-16 md:py-24 bg-emerald-50">
+        <div class="container-xl px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-800">
+                Tin Tức Chăn Nuôi Và Blog Kiến Thức
+            </h2>
+            <p class="text-center text-lg text-gray-600 mb-12">
+                Cập nhật những thông tin mới nhất về kỹ thuật chăn nuôi và thị trường.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Bài viết 1 (Liên kết đến chitiet.html mock-up) -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-lg transition duration-300 card-hover">
+                    <img src="https://placehold.co/600x350/065f46/ffffff?text=Kỹ+Thuật+Nuôi+Heo" alt="Kỹ thuật nuôi Heo" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-amber-500 font-medium">Kỹ Thuật | 20 Thg 10, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 my-2 hover:text-emerald-600 transition duration-150">
+                            Tối Ưu Hóa Khẩu Phần Ăn Cho Heo Nái Sinh Sản
+                        </h3>
+                        <p class="text-gray-600 text-sm line-clamp-3">
+                            Bài viết phân tích chuyên sâu về nhu cầu dinh dưỡng của heo nái trong giai đoạn mang thai và cho con bú, giúp tăng tỷ lệ sinh và sức khỏe đàn con.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Bài viết 2 -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 transition duration-300 card-hover">
+                    <img src="https://placehold.co/600x350/f59e0b/ffffff?text=Thị+Trường+Thủy+Sản" alt="Thị trường Thủy Sản" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-amber-500 font-medium">Thị Trường | 15 Thg 10, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 my-2 hover:text-emerald-600 transition duration-150">
+                            Dự Đoán Xu Hướng Giá Cả Nguyên Liệu Thức Ăn Cuối Năm
+                        </h3>
+                        <p class="text-gray-600 text-sm line-clamp-3">
+                            Phân tích tác động của biến động thị trường toàn cầu đến nguồn cung cấp và giá các loại nguyên liệu chính như bột cá và đậu nành.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Bài viết 3 -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 transition duration-300 card-hover">
+                    <img src="https://placehold.co/600x350/10b981/ffffff?text=Phòng+Bệnh+Gia+Cầm" alt="Phòng bệnh Gia cầm" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-sm text-amber-500 font-medium">Phòng Bệnh | 01 Thg 10, 2025</span>
+                        <h3 class="text-xl font-bold text-gray-800 my-2 hover:text-emerald-600 transition duration-150">
+                            Các Biện Pháp Phòng Ngừa Dịch Bệnh Trong Mùa Mưa Lũ
+                        </h3>
+                        <p class="text-gray-600 text-sm line-clamp-3">
+                            Hướng dẫn chi tiết về việc quản lý chuồng trại, vệ sinh và tăng cường dinh dưỡng để bảo vệ đàn gia cầm khỏi các bệnh truyền nhiễm.
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <!-- Nút xem thêm -->
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center color-primary hover:bg-emerald-700 text-white font-bold py-3 px-6 rounded-xl transition duration-300 shadow-lg">
+                    Xem Tất Cả Bài Viết
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PHẦN KÊU GỌI LIÊN HỆ CUỐI CÙNG (FINAL CTA) - LIÊN KẾT ĐẾN LIENHE.HTML -->
+    <section class="py-16 bg-emerald-900">
+        <div class="container-xl px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                Bạn Cần Giải Pháp Dinh Dưỡng Tối Ưu?
+            </h2>
+            <p class="text-xl text-emerald-200 mb-8">
+                Hãy liên hệ ngay với đội ngũ chuyên gia của chúng tôi để nhận được tư vấn miễn phí!
+            </p>
+            <a href="lienhe.html" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold py-3 px-10 rounded-xl transition duration-300 transform hover:scale-105 shadow-2xl inline-block">
+                Tư Vấn Ngay Hôm Nay
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
